@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f0f0f;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background: #111;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgb(111, 0, 255);
+}
+
+.status {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: rgb(111, 0, 255);
+  text-shadow: 0 0 10px rgb(111, 0, 255), 0 0 20px rgb(111, 0, 255);
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  background: #111;
+  border: 2px solid rgb(111, 0, 255);
+  font-size: 2rem;
+  font-weight: bold;
+  height: 90px;
+  width: 90px;
+  margin: 5px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 12px;
+  color: rgb(255, 0, 85);
+  box-shadow: 0 0 10px rgb(111, 0, 255), inset 0 0 10px rgb(111, 0, 255);
+  transition: all 0.2s ease;
+}
+
+.square:hover {
+  background: rgb(111, 0, 255);
+  color: #000000;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgb(111, 0, 255), inset 0 0 20px rgb(111, 0, 255);
+}
+
+.reset-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  background: rgb(111, 0, 255);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  box-shadow: 0 0 15px rgb(111, 0, 255), 0 0 30px rgb(111, 0, 255);
+  transition: 0.2s;
+}
+
+.reset-btn:hover {
+  background: rgb(111, 0, 255);
+  box-shadow: 0 0 25px rgb(111, 0, 255), 0 0 50px rgb(111, 0, 255);
+}
+
+/* layout principal */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+/* jogo centralizado */
+.game {
+  text-align: center;
+}
+
+/* tabela lateral */
+.scoreboard {
+  text-align: center;
+  color: white;
+}
+
+.scoreboard table {
+  border-collapse: collapse;
+  width: 220px;
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid rgb(111, 0, 255);
+  box-shadow: 0 0 15px rgb(111, 0, 255);
+}
+
+.scoreboard th,
+.scoreboard td {
+  border: 1px solid rgb(111, 0, 255);
+  padding: 8px;
+  font-size: 18px;
+}
+
+.scoreboard th {
+  background: #111;
+}
+
+.x-color {
+  color: #37b817; /* vinho */
+  font-weight: bold;
+}
+
+.o-color {
+  color: rgb(247, 15, 15);
+  font-weight: bold;
+}
